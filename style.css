@@ -1,0 +1,138 @@
+.page-body {
+    background-color: #1F2A44;
+    color: #fafaf7;
+    text-align: center;
+    font-family: Georgia;
+    font-size: 16px;
+    margin: 0;
+    padding-bottom: 50px;
+}
+
+.site-header {
+    min-height: 90px;
+    width: 90%;
+    max-width: 1200px;
+    background-color: #E8DCCB;
+    color: #1F2A44;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    border-radius: 10px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.site-intro {
+    width: 85%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.intro-text {
+    color: #E8DCC8;
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.era-banner {
+    background-color: #E8DCC8;
+    min-height: 90px;
+    max-width: 85%;
+    margin: 30px auto 20px auto;
+    border-radius: 15px;
+    border: 4px solid #C6A75E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #1F2A44;
+    font-family: Georgia;
+}
+
+.cards-container {
+    display: flex;
+    gap: 20px;
+    width: 85%;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.artwork-link {
+    text-decoration: none;
+    color: inherit;
+    flex: 1 1 400px;
+    max-width: 550px;
+}
+
+.artwork-card {
+    background-color: #E8DCC8;
+    border-radius: 15px;
+    padding: 15px;
+    border: 4px solid #C6A75E;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-sizing: border-box;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.artwork-card:hover {
+    transform: translateY(-11px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.3);
+    border-color: #b08d3e;
+}
+
+.artwork-image {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.artwork-info {
+    text-align: left;
+    font-family: Georgia, serif;
+}
+
+.artwork-title {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+    color: #1F2A44;
+}
+
+.artwork-artist {
+    margin: 0;
+    font-size: 14px;
+    color: #555555;
+}
+
+.site-credits {
+    text-align: center;
+    color: #C6A75E;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 40px auto 20px auto;
+    width: 85%;
+}
+
+body {
+  background-image: url("1212.jpeg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 100vh;
+  margin: 0;
+}
+.video
+{
+    
+     margin: 40px auto 20px auto;
+       padding: 50px; 
+      border: #b08d3e 3px solid;
+}
